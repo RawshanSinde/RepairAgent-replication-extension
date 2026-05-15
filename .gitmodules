@@ -1,0 +1,6 @@
+[submodule "apr-llm-judge-extension"]
+	path = apr-llm-judge-extension
+	url = https://github.com/RawshanSinde/apr-llm-judge-extension.git
+[submodule "repair_agent/defects4j"]
+	path = repair_agent/defects4j
+	url = https://github.com/rjust/defects4j.git
