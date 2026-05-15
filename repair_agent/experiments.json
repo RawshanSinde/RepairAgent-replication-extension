@@ -1,0 +1,8 @@
+{
+  "budget_control": {
+    "name": "NO-TRACK"
+  },
+  "external_fix_strategy": 0,
+  "repetition_handling": "TOP3",
+  "commands_limit": 1000000
+}

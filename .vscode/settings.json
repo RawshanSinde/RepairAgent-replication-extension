@@ -1,0 +1,10 @@
+{
+  "files.watcherExclude": {
+    "**/repair_agent/auto_gpt_workspace/**": true,
+    "**/repair_agent/defects4j/**": true
+  },
+  "search.exclude": {
+    "**/repair_agent/auto_gpt_workspace/**": true,
+    "**/repair_agent/defects4j/**": true
+  }
+}
